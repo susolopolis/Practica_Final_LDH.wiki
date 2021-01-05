@@ -1,4 +1,4 @@
-# **Guía de Uso de la Aplicación**
+# **Links de interés**
 
 **[Link de SonarCloud](https://sonarcloud.io/dashboard?id=PruebasUnitarias)**
 

@@ -36,7 +36,7 @@ Una vez realizada la documentación, ésta se generará utilizando la configurac
 No obstante, dada la infraestructura del proyecto, se desea generar la documentación en el último elemento de la cadena, que será con la herramienta de integración continua Travis. 
 
 ## **JUnit 5**
-La zona de pruebas unitarias de la aplicación se implementó por medio de **JUnit** en su versión 5, cuya documentación puede encontrarse **[aquí](https://junit.org/junit5/docs/current/user-guide/)**. Principalmente para su uso se emplearán los métodos de aserción además de las anotaciones pertenecientes a la librería.
+La sección de pruebas unitarias de la aplicación se implementó por medio de **JUnit** en su versión 5, cuya documentación puede encontrarse **[aquí](https://junit.org/junit5/docs/current/user-guide/)**. Principalmente para su uso se emplearán los métodos de aserción además de las anotaciones pertenecientes a la librería.
 
 Si se desea testar el ejemplo anterior:
 
@@ -48,3 +48,7 @@ public void testMostrarHolaMundo(){
   assertEquals("Hola, Mundo", cE.mostrarHolaMundo(true));
 }
 ```
+
+Nuevamente, se pretende comprobar la correcta ejecución de todos los test por medio de Maven una vez se haga uso del sistema de integración continua.
+
+## **Maven**

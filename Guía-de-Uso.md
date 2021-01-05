@@ -6,7 +6,7 @@
 
 # **Configuración de la aplicación**
 ## **Doxygen**
-Para proceder a la documentación del proyecto se ha escogido la herramienta Doxygen, cuya principal forma de operar es usando una sintaxis similar al conocido **JavaDoc**, comentando cada uno de los atributos, métodos, parámetros y clases que conformarán el proyecto. Un ejemplo directo de su uso:
+Para proceder a la documentación del proyecto se ha escogido la herramienta **[Doxygen](https://www.doxygen.nl/manual/starting.html)**, cuya principal forma de operar es usando una sintaxis similar al conocido **JavaDoc**, comentando cada uno de los atributos, métodos, parámetros y clases que conformarán el proyecto. Un ejemplo directo de su uso:
 
 ```java
 /**

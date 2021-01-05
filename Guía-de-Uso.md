@@ -13,7 +13,10 @@ Para proceder a la documentación del proyecto se ha escogido la herramienta Dox
 * Método para mostrar por consola una cadena de texto.
 *
 * En este método se muestra a través de la consola una cadena de texto de prueba. En este caso
-* la cadena String a mostrar se trata de "Hola, Mundo".
+* la cadena String a mostrar se trata de "Hola, Mundo", y solo será mostrada en caso de que el 
+* parámetro booleano que se indica al método sea "true".
+*
+* @param mostrar Un booleano. El estado que permitirá mostrar la cadena por consola en función de si es true o false.
 */
 public void mostrarHolaMundo(boolean mostrar){
   if(mostrar)

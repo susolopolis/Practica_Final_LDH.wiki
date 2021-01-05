@@ -14,13 +14,18 @@ Para proceder a la documentación del proyecto se ha escogido la herramienta Dox
 *
 * En este método se muestra a través de la consola una cadena de texto de prueba. En este caso
 * la cadena String a mostrar se trata de "Hola, Mundo", y solo será mostrada en caso de que el 
-* parámetro booleano que se indica al método sea "true".
+* parámetro booleano que se indica al método sea "true". Además, se retornará la cadena correspondiente.
 *
 * @param mostrar Un booleano. El estado que permitirá mostrar la cadena por consola sea true o false.
+* @return La cadena vacía o "Hola, Mundo" en función de si se desea mostrar o no.
 */
-public void mostrarHolaMundo(boolean mostrar){
+public String mostrarHolaMundo(boolean mostrar){
+  String mostrar = "";
   if(mostrar)
+    mostrar = "Hola, Mundo";
     System.out.println("Hola, Mundo");
+
+  return mostrar;
 }
 
 ```
@@ -30,4 +35,4 @@ Una vez realizada la documentación, ésta se generará utilizando la configurac
 No obstante, dada la infraestructura del proyecto, se desea generar la documentación en el último elemento de la cadena, que será con la herramienta de integración continua Travis. 
 
 ## **JUnit 5**
-La zona de pruebas unitarias de la aplicación se implementó por medio de **JUnit** en su versión **5** 
+La zona de pruebas unitarias de la aplicación se implementó por medio de **JUnit** en su versión 5, cuya documentación puede encontrarse [aquí] (https://junit.org/junit5/docs/current/user-guide/) 

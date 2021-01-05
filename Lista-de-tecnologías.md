@@ -6,5 +6,5 @@ En este proyecto se inició el desarrollo de la aplicación en Java en una prime
 2. Pruebas unitarias con **JUnit 5**
 3. Gestión y automatización de construcción con **Maven**
 4. Análisis continuo del código en la nube con **SonarCloud**
-5. Sistema de control de versiones **git** y gestor online **GitHub**
+5. Sistema de control de versiones **git** y gestor remoto **GitHub**
 6. Sistema de integración continua: **Travis CI**

@@ -6,3 +6,14 @@
 
 # **Configuración de la aplicación**
 ## **Doxygen**
+Para proceder a la documentación del proyecto se ha escogido la herramienta Doxygen, cuya principal forma de operar es usando una sintaxis similar al conocido **JavaDoc**, comentando cada uno de los atributos, métodos, parámetros y clases que conformarán el proyecto. Un ejemplo directo de su uso:
+
+```java
+/**
+* Método para mostrar por consola una cadena de texto.
+*
+* En este método se muestra a través de la consola una cadena de texto de prueba. En este caso
+* la cadena String a mostrar se trata de "Hola, Mundo".
+
+System.out.println("Hola, Mundo");
+```

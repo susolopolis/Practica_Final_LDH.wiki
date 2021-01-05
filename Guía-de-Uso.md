@@ -25,7 +25,9 @@ public void mostrarHolaMundo(boolean mostrar){
 
 ```
 
-Una vez realizada la documentación, ésta se generará utilizando la configuración del archivo **Doxyfile** que se puede encontrar en el repositorio. No obstante, dada la infraestructura del proyecto, se desea generar la documentación en el último elemento de la cadena, que será con la herramienta de integración continua Travis. 
+Una vez realizada la documentación, ésta se generará utilizando la configuración del archivo **Doxyfile** que se puede encontrar en el repositorio. 
+
+No obstante, dada la infraestructura del proyecto, se desea generar la documentación en el último elemento de la cadena, que será con la herramienta de integración continua Travis. 
 
 ## **JUnit 5**
 La zona de pruebas unitarias de la aplicación se implementó por medio de **JUnit** en su versión **5** 

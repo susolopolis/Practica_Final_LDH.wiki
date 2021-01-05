@@ -112,4 +112,14 @@ deploy:
     branch: main
 ```
 
-Básicamente se puede comprobar que se establecen los parámetros para los cuales se configurará la máquina remota sobre la que se ejecutará todo lo deseado. Primeramente 
+Básicamente se puede comprobar que se establecen los parámetros para los cuales se configurará la máquina remota sobre la que se ejecutará todo lo deseado. Primeramente se establece que el sistema operativo a utilizar será Linux, y la distribución empleada Xenial (se trata de la versión 16.0.4 LTS de Ubuntu). 
+
+Además, se indica uno de los servicios a utilizar: **xvfb**, el cual será necesario para poder **ejecutar pruebas [sobre la IGU](https://docs.travis-ci.com/user/gui-and-headless-browsers/#using-xvfb-to-run-tests-that-require-a-gui) de la aplicación** y un kit de desarrollo para Java como puede ser openjdk11.
+
+Como añadidos, se indica la instalación de las operaciones para *sonarcloud* con la clave de la organización así como el token para el proyecto. Además, en apt también se incluirá la orden para generar toda la documentación asociada al proyecto con **doxygen**.
+
+Posteriormente, se establecen las acciones que la máquina ejecutará, por medio del _script_: **Maven** con la orden _sonar_ ; y generación de la documentación **doxygen** usando el fichero _Doxyfile_.
+
+Como última parte del fichero se indica dónde se indexará toda la documentación generada. En este caso, se alojará en una subrama creada (llamada _gh-pages_) en este mismo repositorio de GitHub. Estas indicaciones están basadas en la información indicada en **[Doxygen with Travis CI to gh-pages](https://gist.github.com/bmegli/e22ba525dda0b197b2d4440d08f43ae2)**.
+
+Con todo lo explicado en este informe, la aplicación se podrá ejecutar y analizar correctamente de una manera muy práctica, eficiente, además de muy completa.

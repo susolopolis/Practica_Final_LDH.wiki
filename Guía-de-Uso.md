@@ -51,4 +51,11 @@ public void testMostrarHolaMundo(){
 
 Nuevamente, se pretende comprobar la correcta ejecución de todos los test por medio de Maven una vez se haga uso del sistema de integración continua.
 
+### Nota importante
+Cabe destacar que en este proyecto en particular, al tratar de someter a casos de prueba todo el código posible, al disponer esta aplicación de una interfaz gráfica de usuario también se probaron los elementos de ésta. Los test corren de manera satisfactoria de forma local en una máquina estándar con un sistema operativo y software estándar (en este caso se desarrolló empleando el IDE de JetBrains, IntelliJ IDEA bajo Windows 10). 
+
+Surgirán problemas no obstante en el momento de correr esta sección de test de la IGU a la hora de correrlos bajo Travis CI, por lo que es importante tener en cuenta el sistema operativo bajo el que correrá la máquina remota y tener en cuenta aspectos como la propiedad _headless_ de Java a la hora de emplear este tipo de pruebas unitarias.
+
+Más información en: **[Using xvfb to Run Tests That Require a GUI](https://docs.travis-ci.com/user/gui-and-headless-browsers/#using-xvfb-to-run-tests-that-require-a-gui)** así como **[Using Headless Mode in the Java SE Platform](https://www.oracle.com/technical-resources/articles/javase/headless.html)**
+
 ## **Maven**

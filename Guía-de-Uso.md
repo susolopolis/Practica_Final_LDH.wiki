@@ -15,6 +15,9 @@ Para proceder a la documentación del proyecto se ha escogido la herramienta Dox
 * En este método se muestra a través de la consola una cadena de texto de prueba. En este caso
 * la cadena String a mostrar se trata de "Hola, Mundo".
 */
+public void mostrarHolaMundo(boolean mostrar){
+  if(mostrar)
+    System.out.println("Hola, Mundo");
+}
 
-System.out.println("Hola, Mundo");
 ```

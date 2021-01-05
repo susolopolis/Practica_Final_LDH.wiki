@@ -36,4 +36,15 @@ Una vez realizada la documentación, ésta se generará utilizando la configurac
 No obstante, dada la infraestructura del proyecto, se desea generar la documentación en el último elemento de la cadena, que será con la herramienta de integración continua Travis. 
 
 ## **JUnit 5**
-La zona de pruebas unitarias de la aplicación se implementó por medio de **JUnit** en su versión 5, cuya documentación puede encontrarse **[aquí](https://junit.org/junit5/docs/current/user-guide/)**
+La zona de pruebas unitarias de la aplicación se implementó por medio de **JUnit** en su versión 5, cuya documentación puede encontrarse **[aquí](https://junit.org/junit5/docs/current/user-guide/)**. Principalmente para su uso se emplearán los métodos de aserción además de las anotaciones pertenecientes a la librería.
+
+Si se desea testar el ejemplo anterior:
+
+```java
+@Test
+public void testMostrarHolaMundo(){
+  ClaseEjemplo cE = new ClaseEjemplo();
+  assertEquals("", cE.mostrarHolaMundo(false));
+  assertEquals("Hola, Mundo", cE.mostrarHolaMundo(true));
+}
+```

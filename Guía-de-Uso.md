@@ -21,6 +21,7 @@ Para proceder a la documentación del proyecto se ha escogido la herramienta Dox
 */
 public String mostrarHolaMundo(boolean mostrar){
   String mostrar = "";
+
   if(mostrar) {
     mostrar = "Hola, Mundo";
     System.out.println("Hola, Mundo");
